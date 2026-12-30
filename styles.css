@@ -104,7 +104,9 @@ details:not([open]) .less,details[open] .more{display:none}
 .cols{display:grid;grid-template-columns:repeat(6,1fr);border-top:3px double var(--rule)}
 .cols article{grid-column:span 2;padding:22px 20px;border-left:1px solid var(--rule)}
 .cols article:nth-child(3n+1){border-left:0;padding-left:0}.cols article:nth-child(3n){padding-right:0}
-.cols:not(.four) article:nth-child(n+4){border-top:1px solid var(--rule)}
+.cols:not(.four) article:nth-child(n+4){grid-column:span 3;border-top:1px solid var(--rule)}
+.cols:not(.four) article:nth-child(5){padding-right:0}
+.sites{padding-left:22px;margin:10px 0 0}.sites li{padding:4px 0 4px 4px;margin:0;border-top:1px solid var(--rule)}.sites li::marker{font:700 15px var(--head)}
 .cols .logo{height:130px}.cols .logo img{max-height:94px;max-width:min(100%,200px)}
 .cols h3{font-size:23px;margin-top:14px}.cols .by{margin:4px 0 8px}
 
