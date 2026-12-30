@@ -78,6 +78,7 @@ dt{font:900 29px/1 var(--head)}dd{font-size:15px;line-height:1.35}
 .inside a+a{border-left:1px solid var(--rule)}
 .inside b{display:block;font:900 21px/1.2 var(--head)}
 .inside a:hover b{text-decoration:underline}
+.sec{font-size:clamp(27px,3.8vw,40px);text-align:center;border-top:3px double var(--rule);padding:22px 0 14px}
 .contact{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 28px;margin-top:16px}
 
 /* Page 2 */
