@@ -69,7 +69,7 @@ figcaption{font-style:italic;font-size:14px;padding:6px 0;border-bottom:1px soli
 .intro::first-letter{float:left;font:900 66px/.8 var(--head);padding:6px 8px 0 0}
 .box h2{font-size:23px;text-align:center;border-bottom:1px solid var(--rule);padding-bottom:10px}
 .top{text-align:center;padding:12px 0;border-bottom:1px solid var(--rule)}
-.top b{display:block;font:900 24px/1.15 var(--head)}
+.top{list-style:none;margin:0}.top li{margin:0;font-size:15px}.top li+li{margin-top:12px}.top b{display:block;font:900 20px/1.15 var(--head);text-wrap:balance}
 .box dl div{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:center;padding:16px 0}
 .box dl div+div{border-top:1px solid #3a352955}
 dt{font:900 29px/1 var(--head)}dd{font-size:15px;line-height:1.35}
